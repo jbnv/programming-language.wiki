@@ -8,6 +8,8 @@
 
 **__clone()**
 
+[Type-casting magic methods]
+
 ## Function Evaluators
 
 **__empty()** Value returned by `empty($object)`.
@@ -30,23 +32,7 @@
 
 **__callStatic()**
 
-## Type Casting
 
-**__toString()**
-
-**__toInteger()**
-
-**__toFloat()**
-
-**__toDouble()**
-
-**__toBoolean()**
-
-**__toArray()**
-
-**__true()**
-
-**__false()**
 
 ## Transformation
 
