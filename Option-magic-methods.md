@@ -1,0 +1,1 @@
+**__else(Option $replacement)** Returns this option if non-empty, or the passed option otherwise.
