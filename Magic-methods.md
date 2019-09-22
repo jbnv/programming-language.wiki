@@ -10,7 +10,6 @@
 
 **__count()** Value returned by `count($object)`.
 
-
 ## Unspecified Properties
 
 **__get()**
@@ -44,6 +43,18 @@
 **__true()**
 
 **__false()**
+
+# Transformation
+
+**__serialize()**
+
+**__unserialize()**
+
+**__toJson()**
+
+**__fromJson()**
+
+**__dump()**
 
 # Array Access
 
