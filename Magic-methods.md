@@ -8,6 +8,10 @@
 
 **__clone()**
 
+## Function Evaluators
+
+**__empty()** Value returned by `empty($object)`.
+
 **__count()** Value returned by `count($object)`.
 
 ## Unspecified Properties
@@ -44,7 +48,7 @@
 
 **__false()**
 
-# Transformation
+## Transformation
 
 **__serialize()**
 
@@ -56,7 +60,7 @@
 
 **__dump()**
 
-# Array Access
+## Array Access
 
 **__offsetExists()** Enables `isset($object[$offset])`.
 
@@ -66,7 +70,7 @@
 
 **__offsetUnset()**
 
-# Iterator Access
+## Iterator Access
 
 **__generate()**
 
@@ -79,8 +83,3 @@
 **__rewind()**
 
 **__more(): boolean**
-
-
-
-
-
